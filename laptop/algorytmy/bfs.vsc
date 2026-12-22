@@ -1,0 +1,20 @@
+vector <int> g[2003];
+bool vis[2003];
+int dist[2003];
+
+void bfs(int x) {
+    queue<int> q;
+    q.push(x);
+    vis[x] = true;
+    while (!q.empty()) {
+        int v = q.front();
+        q.pop();
+        for (auto i: g[v]) {
+            if (!vis[i]) {
+                q.push(i);
+                vis[i] = true;
+                dist[i] = dist[v] + 1;
+            }
+        }
+    }
+}

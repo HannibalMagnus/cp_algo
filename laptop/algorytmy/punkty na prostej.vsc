@@ -1,0 +1,15 @@
+pair<int,int>a;
+pair<int,int>b;
+pair<int,int>c;
+int ilocz() {
+	int x1 = c.first - a.first;
+	int y1 = c.second - a.second;
+	int x2 = c.first - b.first;
+	int y2 = c.second-b.second;
+	return x1*y2-x2*y1;
+}
+// i to jest wieksze od zera to masz po lewej
+// jesli to jest rowne 0 to znajduje sie na prostej
+// jesli to jest mniejsze od zera to znajduje sie po prawej
+// a i b to punkty na prostej
+// c to punkt wzgledem proste

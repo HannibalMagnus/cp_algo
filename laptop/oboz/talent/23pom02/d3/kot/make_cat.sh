@@ -1,0 +1,1 @@
+g++ -std=c++17 cat.cpp kotlib.cpp -o cat -Wall -Wextra -Wshadow -fsanitize=address,undefined

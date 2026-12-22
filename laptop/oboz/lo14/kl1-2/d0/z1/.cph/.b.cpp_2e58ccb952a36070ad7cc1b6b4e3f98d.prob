@@ -1,0 +1,1 @@
+{"name":"Local: b","url":"c:\\maciek\\programowanie\\c++\\oboz\\lo14\\kl2-2\\d0\\z1\\b.cpp","tests":[{"id":1673883901661,"input":"3 6\n1 -3\n-10 1 2 1\n1 1 3 2 -1 5 2 -3","output":"5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\maciek\\programowanie\\c++\\oboz\\lo14\\kl2-2\\d0\\z1\\b.cpp","group":"local","local":true}

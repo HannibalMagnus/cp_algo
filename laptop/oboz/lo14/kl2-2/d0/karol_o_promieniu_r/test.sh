@@ -1,0 +1,15 @@
+green='\033[1;32m'
+red='\033[0;31m'
+blank='\033[0m'
+for ((i = 1;;i++))
+do
+    ./gen $i > in
+    ./a < in > out_a
+    ./b < in > out_b
+    if diff -b -w out_a out_b
+    then
+        echo -ne "\rTest $i ${green}OK${blank}";
+    else
+        echo "\rTest $i ${red}ZLE!!!!${blank}\n";
+    fi
+done

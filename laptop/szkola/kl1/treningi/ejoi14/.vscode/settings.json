@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "regex": "cpp",
+        "valarray": "cpp",
+        "ostream": "cpp"
+    }
+}

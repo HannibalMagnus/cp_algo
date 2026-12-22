@@ -1,0 +1,11 @@
+bool st[1000006];
+
+void generate() {
+    for (int i=2; i*i<=1000006; i++) {
+        if (!st[i]) {
+            for (int p=i*2; p<1000006; p+=i) {
+                st[p]=true;
+            }
+        }
+    }
+}

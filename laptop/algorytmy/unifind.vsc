@@ -1,0 +1,10 @@
+int unifind[200005];
+
+int find(int x) {
+    if (unifind[x] == x) return x;
+    return unifind[x] = find(unifind[x]);
+}
+
+void uni(int a, int b) {
+    unifind[find(a)] = find(b);
+}

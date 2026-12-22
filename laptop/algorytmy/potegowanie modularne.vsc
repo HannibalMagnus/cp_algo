@@ -1,0 +1,6 @@
+ll exp(ll a, ll b) {
+    if (b == 0) return 1;
+    ll c = exp(a, b / 2);
+    if (b % 2 == 0) return (c * c) % mod;
+    return (((c * c) % mod) * a) % mod;
+}
